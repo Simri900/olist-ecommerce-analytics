@@ -121,3 +121,12 @@ This is a portfolio project developed for educational and analytical purposes us
 
 ### Customer & Operations Analysis
 ![Customer & Operations Analysis](customer-operations-analysis.png)
+
+
+## Live Power BI App
+
+Explore the interactive dashboard through the published Microsoft Fabric app:
+
+[Open Olist E-Commerce Analytics](https://app.fabric.microsoft.com/Redirect?action=OpenApp&appId=0b11173f-ffd5-42b4-ae85-38dcec8a2184&ctid=12b4fbf9-dea8-4490-bede-9cc40309ad61&experience=fabric-developer)
+
+*Note: Access may require signing in with an authorised Microsoft account.*
