@@ -130,3 +130,39 @@ Explore the interactive dashboard through the published Microsoft Fabric app:
 [Open Olist E-Commerce Analytics](https://app.fabric.microsoft.com/Redirect?action=OpenApp&appId=0b11173f-ffd5-42b4-ae85-38dcec8a2184&ctid=12b4fbf9-dea8-4490-bede-9cc40309ad61&experience=fabric-developer)
 
 *Note: Access may require signing in with an authorised Microsoft account.*
+
+
+
+## Technical Documentation
+
+Detailed project documentation is available in the `docs/` directory:
+
+- [Data Architecture](docs/data-architecture.md)
+- [Data Model](docs/data-model.md)
+- [ETL Pipeline](docs/etl-pipeline.md)
+
+## Dashboard Screenshots
+
+The repository includes screenshots of both Power BI report pages:
+
+- Executive Overview
+- Customer & Operations Analysis
+
+## Live Power BI App
+
+Explore the interactive report through the published Microsoft Fabric app:
+
+[Open Olist E-Commerce Analytics](https://app.fabric.microsoft.com/Redirect?action=OpenApp&appId=0b11173f-ffd5-42b4-ae85-38dcec8a2184&ctid=12b4fbf9-dea8-4490-bede-9cc40309ad61&experience=fabric-developer)
+
+*Access may require signing in with an authorised Microsoft account.*
+
+## Testing and Reproducibility
+
+This repository provides project documentation, dashboard screenshots and access to the published Power BI app. Visitors with appropriate Microsoft Fabric access can explore the interactive reports and independently validate the implementation.
+
+## Limitations
+
+- The geolocation dataset was excluded.
+- Customer reviews are not currently incorporated into the semantic model.
+- Independent runtime validation of the sample Row-Level Security role remains pending.
+- The project uses the publicly available Olist dataset for educational and portfolio purposes.
