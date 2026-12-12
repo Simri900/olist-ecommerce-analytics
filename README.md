@@ -113,3 +113,11 @@ The Fabric data pipeline, semantic model, report pages and published Power BI ap
 ## Disclaimer
 
 This is a portfolio project developed for educational and analytical purposes using the publicly available Olist Brazilian E-Commerce dataset.
+
+## Dashboard Screenshots
+
+### Executive Overview
+![Executive Overview](executive-overview.png)
+
+### Customer & Operations Analysis
+![Customer & Operations Analysis](customer-operations-analysis.png)
